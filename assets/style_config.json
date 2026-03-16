@@ -1,0 +1,34 @@
+{
+  "fonts": {
+    "headline": "Neuton, serif",
+    "body": "Hanken Grotesk, sans-serif",
+    "data": "Hanken Grotesk, sans-serif"
+  },
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#edf1f2",
+    "gridlines": "#d0dbdd",
+    "text_primary": "#0c2a30",
+    "text_secondary": "#78a0a3",
+    "series": {
+      "O-1": "#348397",
+      "EB-1A": "#1a1a1a",
+      "EB-2 NIW": "#da5831",
+      "H-1B": "#78a0a3",
+      "O-1A": "#7dceda"
+    },
+    "accent": {
+      "gold": "#f4da91",
+      "warning": "#8d381c",
+      "positive": "#709628",
+      "purple": "#503961"
+    },
+    "teal_ramp": ["#0c2a30", "#194852", "#348397", "#7dceda", "#b7f6fc"]
+  },
+  "design": {
+    "border_radius": "4px",
+    "chart_margin": {"top": 40, "right": 30, "bottom": 50, "left": 60},
+    "annotation_style": "Hanken Grotesk Light, 12px, #78a0a3",
+    "title_style": "Neuton Regular, 24px, #0c2a30"
+  }
+}
